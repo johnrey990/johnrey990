@@ -1,0 +1,105 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.tmp
+*.swp
+*.swo
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.der
+*.cer
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
+htmlcov/
+
+# Node / JS
+node_modules/
+dist/
+build/
+.npmrc
+.yarn*
+.pnpm-store/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+.target/
+
+# Go
+bin/
+*.test
+
+# Ruby
+.bundle/
+vendor/bundle/
+
+# Rust
+target/
+
+# Monorepo and tooling
+.idea/
+.vscode/
+.cache/
+coverage/
+.out/
+.tmp/
+
+# Databases and data
+*.sqlite*
+*.db
+*.mdb
+*.sql
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.avro
+
+# OS
+.Trashes
+.Spotlight-V100
+.fseventsd
+
+# Images and binaries
+*.bin
+*.exe
+*.dll
+*.so
+*.dylib
+*.iso
+*.img
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Misc
+*.bak
+*.old
+*.orig
